@@ -42,3 +42,5 @@ shape = SubResource("RectangleShape2D_5febu")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreZone" unique_id=1967362561]
 position = Vector2(0, -5)
 shape = SubResource("RectangleShape2D_6453q")
+
+[connection signal="body_entered" from="ScoreZone" to="." method="_on_score_zone_body_entered"]
